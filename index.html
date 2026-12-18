@@ -3,106 +3,136 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-<title>Longet App</title>
+<title>Longet Shop</title>
 <script src="https://telegram.org"></script>
 <style>
   :root {
-    --bg: #130b1c;
-    --card: #1f142e;
-    --input: #2b1d3d;
-    --text: #ffffff;
-    --muted: #9ca3af;
+    --bg: #090708;
+    --card: #141012;
+    --input: #1d171a;
+    --red: #dc2626;
+    --bronze: #d99b52;
+    --silver: #e5e7eb;
+    --muted: #8a8185;
   }
   * { box-sizing: border-box; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; margin: 0; padding: 0; }
-  body { background: var(--bg); color: var(--text); padding: 14px 14px 90px; min-height: 100vh; }
-  .top-bar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; font-size: 13px; }
-  .online { color: #4ade80; font-weight: 600; display: flex; align-items: center; gap: 6px; }
-  .dot { width: 8px; height: 8px; background: #4ade80; border-radius: 50%; box-shadow: 0 0 8px #4ade80; }
-  .badge { background: var(--card); padding: 5px 10px; border-radius: 20px; font-weight: 700; border: 1px solid rgba(255,255,255,0.08); }
-  .banner {
-    background: linear-gradient(135deg, #ec4899, #8b5cf6);
-    border-radius: 22px; padding: 22px 16px; text-align: center;
-    box-shadow: 0 10px 25px rgba(236, 72, 153, 0.35); margin-bottom: 16px;
+  body {
+    background: radial-gradient(circle at 50% 0%, #2a0a0e 0%, var(--bg) 55%);
+    color: var(--silver); padding: 14px 14px 92px; min-height: 100vh;
   }
-  .banner h1 { font-size: 22px; font-weight: 900; letter-spacing: -0.3px; }
-  .banner p { font-size: 12px; opacity: 0.85; margin-top: 4px; }
-  .tabs { display: flex; justify-content: space-around; border-bottom: 1px solid rgba(255,255,255,0.08); margin-bottom: 18px; }
-  .tab { padding: 10px 6px; color: var(--muted); font-weight: 600; font-size: 14px; cursor: pointer; position: relative; }
-  .tab.active { color: #ff4d94; }
-  .tab.active::after { content: ''; position: absolute; bottom: -1px; left: 0; right: 0; height: 3px; background: #ff4d94; border-radius: 3px; }
-  .box { background: var(--card); border-radius: 20px; padding: 16px; border: 1px solid rgba(255,255,255,0.06); }
+  .top-bar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; font-size: 12px; }
+  .online { color: #ef4444; font-weight: 700; display: flex; align-items: center; gap: 6px; background: rgba(220,38,38,0.12); padding: 5px 10px; border-radius: 20px; border: 1px solid rgba(220,38,38,0.3); }
+  .dot { width: 7px; height: 7px; background: #ef4444; border-radius: 50%; box-shadow: 0 0 8px #ef4444; }
+  .badge { background: var(--card); color: var(--bronze); padding: 5px 11px; border-radius: 20px; font-weight: 800; border: 1px solid rgba(217,155,82,0.25); }
+  .hero {
+    background: linear-gradient(145deg, #1b0b0e 0%, #0e0a0b 100%);
+    border: 1px solid rgba(220, 38, 38, 0.45);
+    border-radius: 22px; padding: 20px 16px; text-align: center;
+    box-shadow: 0 0 30px rgba(220, 38, 38, 0.22), inset 0 0 20px rgba(220, 38, 38, 0.1);
+    margin-bottom: 16px;
+  }
+  .crown { font-size: 20px; margin-bottom: -4px; filter: drop-shadow(0 0 6px rgba(220,38,38,0.8)); }
+  .logo-title { font-size: 28px; font-weight: 900; letter-spacing: 0.5px; color: #f3f4f6; text-shadow: 0 2px 12px rgba(220,38,38,0.6); text-transform: uppercase; }
+  .logo-sub { font-size: 15px; font-weight: 900; color: var(--red); letter-spacing: 2px; text-transform: uppercase; margin-top: -2px; }
+  .hero-desc { font-size: 12px; color: var(--muted); margin-top: 8px; }
+  .tabs { display: flex; background: var(--card); padding: 4px; border-radius: 14px; border: 1px solid rgba(255,255,255,0.06); margin-bottom: 16px; }
+  .tab { flex: 1; text-align: center; padding: 10px 4px; color: var(--muted); font-weight: 700; font-size: 13px; border-radius: 10px; cursor: pointer; transition: 0.2s; }
+  .tab.active { background: linear-gradient(135deg, #dc2626, #991b1b); color: #fff; box-shadow: 0 4px 14px rgba(220,38,38,0.4); }
+  .box { background: var(--card); border-radius: 20px; padding: 16px; border: 1px solid rgba(255,255,255,0.07); }
   .input-group { position: relative; margin-bottom: 12px; }
   input {
     width: 100%; background: var(--input); border: 1px solid rgba(255,255,255,0.1);
-    color: #fff; padding: 14px 16px; border-radius: 14px; font-size: 15px; outline: none;
+    color: #fff; padding: 14px 16px; border-radius: 14px; font-size: 15px; outline: none; transition: 0.2s;
   }
-  input:focus { border-color: #ec4899; }
+  input:focus { border-color: var(--red); box-shadow: 0 0 12px rgba(220,38,38,0.25); }
   .self-btn {
     position: absolute; right: 8px; top: 50%; transform: translateY(-50%);
-    background: #3b2854; color: #fff; border: none; padding: 7px 12px;
-    border-radius: 10px; font-size: 12px; font-weight: 600; cursor: pointer;
+    background: rgba(220,38,38,0.2); color: #fca5a5; border: 1px solid rgba(220,38,38,0.4);
+    padding: 7px 12px; border-radius: 10px; font-size: 12px; font-weight: 700; cursor: pointer;
   }
   .packs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 12px 0; }
   .pack {
-    background: var(--input); border: 1px solid rgba(255,255,255,0.08); border-radius: 12px;
-    padding: 10px 6px; text-align: center; cursor: pointer;
+    background: var(--input); border: 1px solid rgba(255,255,255,0.07); border-radius: 12px;
+    padding: 10px 6px; text-align: center; cursor: pointer; transition: 0.15s;
   }
-  .pack.selected { border-color: #ec4899; background: rgba(236,72,153,0.18); }
-  .pack b { display: block; font-size: 14px; }
-  .pack span { font-size: 12px; color: var(--muted); }
-  .rate-info { font-size: 12px; color: var(--muted); margin-bottom: 14px; }
+  .pack.selected { border-color: var(--red); background: rgba(220,38,38,0.18); box-shadow: 0 0 12px rgba(220,38,38,0.25); }
+  .pack b { display: block; font-size: 14px; color: var(--bronze); }
+  .pack span { font-size: 12px; color: var(--silver); font-weight: 600; }
+  .rate-info { font-size: 13px; color: var(--muted); margin-bottom: 14px; text-align: center; }
   .btn-main {
-    width: 100%; background: linear-gradient(90deg, #ec4899, #8b5cf6);
-    border: none; color: #fff; padding: 15px; border-radius: 14px;
-    font-size: 16px; font-weight: 700; cursor: pointer; box-shadow: 0 6px 20px rgba(236,72,153,0.3);
+    width: 100%; background: linear-gradient(90deg, #dc2626, #991b1b);
+    border: 1px solid rgba(255,255,255,0.15); color: #fff; padding: 15px; border-radius: 14px;
+    font-size: 15px; font-weight: 800; letter-spacing: 0.3px; cursor: pointer;
+    box-shadow: 0 6px 20px rgba(220,38,38,0.4); text-transform: uppercase;
   }
+  .btn-main:active { transform: scale(0.98); }
   .nft-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-  .nft-card { background: var(--card); border-radius: 16px; padding: 12px; border: 1px solid rgba(255,255,255,0.07); text-align: center; }
-  .nft-icon { font-size: 36px; margin-bottom: 6px; }
-  .nft-name { font-weight: 700; font-size: 14px; margin-bottom: 4px; }
-  .nft-price { color: #f472b6; font-weight: 800; font-size: 14px; margin-bottom: 10px; }
-  .nft-btn { width: 100%; background: var(--input); color: #fff; border: 1px solid rgba(255,255,255,0.12); padding: 8px; border-radius: 10px; font-weight: 600; cursor: pointer; }
-  .bottom-nav {
-    position: fixed; bottom: 14px; left: 14px; right: 14px;
-    background: rgba(31, 20, 46, 0.92); backdrop-filter: blur(12px);
-    border-radius: 22px; padding: 8px 14px; display: flex; justify-content: space-between; align-items: center;
-    border: 1px solid rgba(255,255,255,0.1);
+  .nft-card {
+    background: var(--card); border-radius: 16px; padding: 14px 10px;
+    border: 1px solid rgba(255,255,255,0.07); text-align: center; display: flex; flex-direction: column; justify-content: space-between;
   }
-  .nav-item { text-align: center; color: var(--muted); font-size: 11px; cursor: pointer; flex: 1; }
-  .nav-item.active { color: #ff4d94; font-weight: 700; }
+  .nft-icon { font-size: 38px; margin-bottom: 6px; filter: drop-shadow(0 4px 10px rgba(0,0,0,0.6)); }
+  .nft-name { font-weight: 700; font-size: 13px; color: #fff; margin-bottom: 4px; }
+  .nft-price { color: var(--bronze); font-weight: 800; font-size: 14px; margin-bottom: 10px; }
+  .nft-btn {
+    width: 100%; background: rgba(220,38,38,0.18); color: #fca5a5;
+    border: 1px solid rgba(220,38,38,0.45); padding: 9px; border-radius: 10px; font-weight: 700; font-size: 12px; cursor: pointer;
+  }
+  .bottom-nav {
+    position: fixed; bottom: 12px; left: 14px; right: 14px;
+    background: rgba(20, 16, 18, 0.94); backdrop-filter: blur(14px);
+    border-radius: 20px; padding: 8px 14px; display: flex; justify-content: space-between; align-items: center;
+    border: 1px solid rgba(220,38,38,0.35); box-shadow: 0 10px 30px rgba(0,0,0,0.8);
+  }
+  .nav-item { text-align: center; color: var(--muted); font-size: 11px; cursor: pointer; flex: 1; font-weight: 600; }
+  .nav-item.active { color: var(--red); }
   .nav-item span { display: block; font-size: 18px; margin-bottom: 2px; }
-  .avatar { width: 34px; height: 34px; border-radius: 50%; background: #ec4899; display: flex; align-items: center; justify-content: center; font-weight: 700; overflow: hidden; }
+  .avatar { width: 34px; height: 34px; border-radius: 50%; background: var(--red); display: flex; align-items: center; justify-content: center; font-weight: 800; color: #fff; overflow: hidden; border: 1px solid var(--bronze); }
   .avatar img { width: 100%; height: 100%; object-fit: cover; }
-  .hidden { display: none; }
+  .modal {
+    position: fixed; inset: 0; background: rgba(0,0,0,0.82); backdrop-filter: blur(6px);
+    display: flex; align-items: center; justify-content: center; padding: 16px; z-index: 100;
+  }
+  .modal-card {
+    background: #161113; border: 1px solid rgba(220,38,38,0.5); border-radius: 22px;
+    padding: 20px; width: 100%; max-width: 360px; box-shadow: 0 0 35px rgba(220,38,38,0.3);
+  }
+  .modal-title { font-size: 18px; font-weight: 800; color: #fff; margin-bottom: 6px; }
+  .modal-sub { font-size: 13px; color: var(--bronze); font-weight: 700; margin-bottom: 14px; }
+  .modal-actions { display: flex; gap: 8px; margin-top: 12px; }
+  .btn-cancel { flex: 1; background: var(--input); color: var(--muted); border: 1px solid rgba(255,255,255,0.1); padding: 13px; border-radius: 12px; font-weight: 700; cursor: pointer; }
+  .hidden { display: none !important; }
 </style>
 </head>
 <body>
 <div class="top-bar">
   <div class="online"><span class="dot"></span> 48 онлайн</div>
-  <div class="badge" style="color:#fbbf24">⭐ Longet Shop</div>
+  <div class="badge">⭐ STARS & NFT</div>
 </div>
 
-<div class="banner">
-  <h1>Купуй Stars та NFT за гривні!</h1>
-  <p>@longSTARS_bot • Миттєве оформлення</p>
+<div class="hero">
+  <div class="crown">👑</div>
+  <div class="logo-title">Longet</div>
+  <div class="logo-sub">Shop</div>
+  <div class="hero-desc">Звёзды Telegram и аренда редких NFT за гривны</div>
 </div>
 
 <div class="tabs">
-  <div class="tab active" onclick="switchTab('stars', this)">Stars</div>
-  <div class="tab" onclick="switchTab('nft', this)">Аренда NFT</div>
-  <div class="tab" onclick="switchTab('calc', this)">Калькулятор</div>
+  <div class="tab active" id="t-stars" onclick="switchTab('stars')">⭐ Stars</div>
+  <div class="tab" id="t-nft" onclick="switchTab('nft')">🚬 Аренда NFT</div>
+  <div class="tab" id="t-calc" onclick="switchTab('calc')">🧮 Калькулятор</div>
 </div>
 
 <div id="tab-stars" class="box">
   <div class="input-group">
-    <input type="text" id="username" placeholder="@username в Telegram">
-    <button class="self-btn" onclick="fillSelf()">Для себя</button>
+    <input type="text" id="username" placeholder="@username получателя">
+    <button class="self-btn" onclick="fillSelf('username')">Для себя</button>
   </div>
   <div class="input-group">
     <input type="number" id="stars-amount" placeholder="Количество звёзд (от 50)" oninput="updatePrice()">
   </div>
   <div class="packs" id="packs-list"></div>
-  <div class="rate-info" id="rate-text">Выбери пакет или введи количество звёзд</div>
+  <div class="rate-info" id="rate-text">Выбери пакет или введи своё количество</div>
   <button class="btn-main" id="buy-stars-btn" onclick="orderStars()">Купить Stars</button>
 </div>
 
@@ -114,54 +144,78 @@
   <div class="input-group">
     <input type="number" id="uah-input" placeholder="Введи сумму в гривнах (₴)" oninput="calcUah()">
   </div>
-  <div class="rate-info" id="calc-result" style="font-size:15px; color:#fff; margin-top:10px;">Напиши сумму, чтобы узнать сколько ⭐ выйдет</div>
+  <div class="rate-info" id="calc-result" style="font-size:15px; color:#fff; margin: 14px 0;">Напиши сумму, чтобы узнать сколько ⭐ выйдет</div>
+  <button class="btn-main hidden" id="calc-buy-btn" onclick="buyFromCalc()">Оформить это количество</button>
+</div>
+
+<div id="nft-modal" class="modal hidden">
+  <div class="modal-card">
+    <div class="modal-title" id="m-nft-name">Аренда NFT</div>
+    <div class="modal-sub" id="m-nft-price">0 ₴</div>
+    <div class="input-group">
+      <input type="text" id="nft-recipient" placeholder="@username или TON-адрес">
+      <button class="self-btn" onclick="fillSelf('nft-recipient')">Для себя</button>
+    </div>
+    <a id="m-nft-link" href="#" target="_blank" style="display:block; text-align:center; color:#fca5a5; font-size:12px; margin-bottom:10px; text-decoration:underline;">🔗 Посмотреть подарок в Telegram</a>
+    <div class="modal-actions">
+      <button class="btn-cancel" onclick="closeModal()">Отмена</button>
+      <button class="btn-main" style="flex:2;" onclick="confirmNftOrder()">Арендовать</button>
+    </div>
+  </div>
 </div>
 
 <div class="bottom-nav">
-  <div class="nav-item active" onclick="switchTab('stars', document.querySelectorAll('.tab')[0])"><span>🏪</span>Магазин</div>
-  <div class="nav-item" onclick="switchTab('nft', document.querySelectorAll('.tab')[1])"><span>🖼</span>NFT</div>
-  <div class="nav-item" onclick="openReviews()"><span>⭐</span>Отзывы</div>
+  <div class="nav-item active" id="n-stars" onclick="switchTab('stars')"><span>⭐</span>Stars</div>
+  <div class="nav-item" id="n-nft" onclick="switchTab('nft')"><span>🚬</span>NFT</div>
+  <div class="nav-item" id="n-calc" onclick="switchTab('calc')"><span>🧮</span>Расчёт</div>
+  <div class="nav-item" onclick="openReviews()"><span>💬</span>Отзывы</div>
   <div class="avatar" id="user-avatar">L</div>
 </div>
 
 <script>
-  const tg = window.Telegram.WebApp;
-  tg.expand();
-  tg.setHeaderColor('#130b1c');
-  tg.setBackgroundColor('#130b1c');
+  const tg = window.Telegram ? window.Telegram.WebApp : null;
+  if (tg) {
+    tg.ready();
+    tg.expand();
+    try {
+      tg.setHeaderColor('#090708');
+      tg.setBackgroundColor('#090708');
+    } catch (e) {}
+  }
 
-  const RATE = 0.90;
+  const BOT_USERNAME = "longSTARS_bot";
   const REVIEWS_LINK = "https://t.me";
+  const RATE = 0.90;
   const PACKS = { 50: 45, 75: 67, 100: 88, 250: 215, 500: 425, 1000: 840 };
   const NFTS = [
-    { icon: "🐸", name: "Plush Pepe (1 дн.)", price: 150 },
-    { icon: "🧢", name: "Durov's Cap (3 дн.)", price: 350 },
-    { icon: "🚬", name: "Vintage Cigar (3 дн.)", price: 250 },
-    { icon: "🍭", name: "Lol Pop (3 дн.)", price: 60 },
-    { icon: "🕯", name: "B-Day Candle (3 дн.)", price: 65 },
-    { icon: "🎅", name: "Santa Hat (7 дн.)", price: 70 }
+    { key: "cigar", icon: "🚬", name: "Vintage Cigar (3 дн.)", price: 250, url: "https://t.me" },
+    { key: "cap", icon: "🧢", name: "Durov's Cap (3 дн.)", price: 350, url: "https://t.me" },
+    { key: "pepe", icon: "🐸", name: "Plush Pepe (1 дн.)", price: 150, url: "https://t.me" },
+    { key: "lolpop", icon: "🍭", name: "Lol Pop (3 дн.)", price: 60, url: "https://t.me" },
+    { key: "bday", icon: "🕯", name: "B-Day Candle (3 дн.)", price: 65, url: "https://t.me" },
+    { key: "santa", icon: "🎅", name: "Santa Hat (7 дн.)", price: 70, url: "https://t.me" }
   ];
 
-  const user = tg.initDataUnsafe?.user;
+  const user = tg && tg.initDataUnsafe ? tg.initDataUnsafe.user : null;
   if (user) {
     if (user.photo_url) {
-      document.getElementById('user-avatar').innerHTML = `<img src="${user.photo_url}">`;
+      document.getElementById('user-avatar').innerHTML = '<img src="' + user.photo_url + '">';
     } else if (user.first_name) {
-      document.getElementById('user-avatar').innerText = user.first_name[0];
+      document.getElementById('user-avatar').innerText = user.first_name[0].toUpperCase();
     }
   }
 
-  function fillSelf() {
-    if (user?.username) {
-      document.getElementById('username').value = '@' + user.username;
+  function fillSelf(inputId) {
+    if (user && user.username) {
+      document.getElementById(inputId).value = '@' + user.username;
     } else {
-      tg.showAlert("У тебя не установлен @username в Telegram. Введи его вручную.");
+      alert("У тебя не указан @username в настройках Telegram. Впиши его вручную.");
     }
   }
 
   const packsEl = document.getElementById('packs-list');
   Object.entries(PACKS).forEach(([s, p]) => {
-    packsEl.innerHTML += `<div class="pack" onclick="selectPack(${s}, this)"><b>${s} ⭐</b><span>${p} ₴</span></div>`;
+    packsEl.innerHTML += '<div class="pack" onclick="selectPack(' + s + ', this)"><b>' + s + ' ⭐</b><span>' + p + ' ₴</span></div>';
   });
 
   function selectPack(s, el) {
@@ -181,61 +235,110 @@
     const info = document.getElementById('rate-text');
     if (s >= 50) {
       const p = getPrice(s);
-      info.innerHTML = `К оплате: <b style="color:#fff">${p} ₴</b>`;
-      btn.innerText = `Купить ${s} ⭐ за ${p} ₴`;
+      info.innerHTML = 'К оплате: <b style="color:#d99b52">' + p + ' ₴</b>';
+      btn.innerText = 'Купить ' + s + ' ⭐ за ' + p + ' ₴';
     } else {
-      info.innerText = `Минимальный заказ — 50 ⭐`;
-      btn.innerText = `Купить Stars`;
+      info.innerText = 'Минимальный заказ — 50 ⭐';
+      btn.innerText = 'Купить Stars';
     }
   }
 
   const nftEl = document.getElementById('nft-list');
-  NFTS.forEach(item => {
-    nftEl.innerHTML += `
-      <div class="nft-card">
-        <div class="nft-icon">${item.icon}</div>
-        <div class="nft-name">${item.name}</div>
-        <div class="nft-price">${item.price} ₴</div>
-        <button class="nft-btn" onclick="orderNft('${item.name}', ${item.price})">Арендовать</button>
-      </div>`;
+  NFTS.forEach((item, idx) => {
+    nftEl.innerHTML +=
+      '<div class="nft-card">' +
+        '<div><div class="nft-icon">' + item.icon + '</div><div class="nft-name">' + item.name + '</div></div>' +
+        '<div><div class="nft-price">' + item.price + ' ₴</div><button class="nft-btn" onclick="openNftModal(' + idx + ')">Арендовать</button></div>' +
+      '</div>';
   });
 
+  let selectedNft = null;
+  function openNftModal(idx) {
+    selectedNft = NFTS[idx];
+    document.getElementById('m-nft-name').innerText = selectedNft.name;
+    document.getElementById('m-nft-price').innerText = 'Стоимость аренды: ' + selectedNft.price + ' ₴';
+    const linkEl = document.getElementById('m-nft-link');
+    if (selectedNft.url) {
+      linkEl.href = selectedNft.url;
+      linkEl.classList.remove('hidden');
+    } else {
+      linkEl.classList.add('hidden');
+    }
+    if (user && user.username && !document.getElementById('nft-recipient').value) {
+      document.getElementById('nft-recipient').value = '@' + user.username;
+    }
+    document.getElementById('nft-modal').classList.remove('hidden');
+  }
+
+  function closeModal() {
+    document.getElementById('nft-modal').classList.add('hidden');
+  }
+
+  let calcStarsCount = 0;
   function calcUah() {
     const uah = parseFloat(document.getElementById('uah-input').value) || 0;
     let stars = Math.floor(uah / RATE);
     for (const [s, p] of Object.entries(PACKS)) {
-      if (p === uah) stars = s;
+      if (p === uah) stars = parseInt(s);
     }
-    document.getElementById('calc-result').innerHTML = uah > 0
-      ? `На <b>${uah} ₴</b> выйдет примерно <b style="color:#f472b6">${stars} ⭐</b>`
-      : `Напиши сумму, чтобы узнать сколько ⭐ выйдет`;
+    calcStarsCount = stars;
+    const resEl = document.getElementById('calc-result');
+    const btnEl = document.getElementById('calc-buy-btn');
+    if (uah > 0 && stars >= 1) {
+      resEl.innerHTML = 'На <b>' + uah + ' ₴</b> выйдет примерно <b style="color:#d99b52">' + stars + ' ⭐</b>';
+      if (stars >= 50) btnEl.classList.remove('hidden');
+      else btnEl.classList.add('hidden');
+    } else {
+      resEl.innerText = 'Напиши сумму, чтобы узнать сколько ⭐ выйдет';
+      btnEl.classList.add('hidden');
+    }
   }
 
-  function switchTab(name, el) {
-    document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
-    if (el) el.classList.add('active');
-    ['stars', 'nft', 'calc'].forEach(id => document.getElementById('tab-' + id).classList.add('hidden'));
+  function buyFromCalc() {
+    switchTab('stars');
+    document.getElementById('stars-amount').value = calcStarsCount;
+    updatePrice();
+  }
+
+  function switchTab(name) {
+    ['stars', 'nft', 'calc'].forEach(id => {
+      document.getElementById('tab-' + id).classList.add('hidden');
+      document.getElementById('t-' + id).classList.remove('active');
+      document.getElementById('n-' + id).classList.remove('active');
+    });
     document.getElementById('tab-' + name).classList.remove('hidden');
+    document.getElementById('t-' + name).classList.add('active');
+    document.getElementById('n-' + name).classList.add('active');
   }
 
   function openReviews() {
-    tg.openTelegramLink(REVIEWS_LINK);
+    if (tg && tg.openTelegramLink) tg.openTelegramLink(REVIEWS_LINK);
+    else window.open(REVIEWS_LINK, '_blank');
+  }
+
+  function sendOrderToBot(payload) {
+    const link = 'https://t.me' + BOT_USERNAME + '?start=' + payload;
+    if (tg && tg.openTelegramLink) {
+      tg.openTelegramLink(link);
+      tg.close();
+    } else {
+      window.location.href = link;
+    }
   }
 
   function orderStars() {
-    const u = document.getElementById('username').value.trim();
+    const u = document.getElementById('username').value.trim().replace(/^@/, '');
     const s = parseInt(document.getElementById('stars-amount').value) || 0;
-    if (!u || u.length < 4) return tg.showAlert("Укажи @username получателя!");
-    if (s < 50) return tg.showAlert("Минимум 50 звёзд!");
-    const p = getPrice(s);
-    tg.sendData(JSON.stringify({ type: "stars", stars: s, price: p, recipient: u.startsWith('@') ? u : '@' + u }));
+    if (!u || u.length < 3) return alert("Укажи корректный @username получателя!");
+    if (s < 50) return alert("Минимальный заказ — 50 звёзд!");
+    sendOrderToBot('stars_' + s + '_' + u);
   }
 
-  function orderNft(name, price) {
-    const defUser = user?.username ? '@' + user.username : '';
-    const rec = prompt(`Аренда: ${name} (${price} ₴)\nВведи @username или TON-адрес получателя:`, defUser);
-    if (!rec || rec.trim().length < 4) return;
-    tg.sendData(JSON.stringify({ type: "nft", item: name, price: price, recipient: rec.trim() }));
+  function confirmNftOrder() {
+    if (!selectedNft) return;
+    const rec = document.getElementById('nft-recipient').value.trim().replace(/^@/, '');
+    if (!rec || rec.length < 3) return alert("Укажи @username или TON-адрес получателя!");
+    sendOrderToBot('nft_' + selectedNft.key + '_' + rec);
   }
 </script>
 </body>
