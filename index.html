@@ -66,18 +66,37 @@
     box-shadow: 0 6px 20px rgba(220,38,38,0.4); text-transform: uppercase;
   }
   .btn-main:active { transform: scale(0.98); }
-  .nft-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .nft-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
   .nft-card {
-    background: var(--card); border-radius: 16px; padding: 14px 10px;
-    border: 1px solid rgba(255,255,255,0.07); text-align: center; display: flex; flex-direction: column; justify-content: space-between;
+    background: var(--card); border-radius: 18px; padding: 10px;
+    border: 1px solid rgba(255,255,255,0.08); display: flex; flex-direction: column; justify-content: space-between;
   }
-  .nft-icon { font-size: 38px; margin-bottom: 6px; filter: drop-shadow(0 4px 10px rgba(0,0,0,0.6)); }
-  .nft-name { font-weight: 700; font-size: 13px; color: #fff; margin-bottom: 4px; }
-  .nft-price { color: var(--bronze); font-weight: 800; font-size: 14px; margin-bottom: 10px; }
-  .nft-btn {
-    width: 100%; background: rgba(220,38,38,0.18); color: #fca5a5;
-    border: 1px solid rgba(220,38,38,0.45); padding: 9px; border-radius: 10px; font-weight: 700; font-size: 12px; cursor: pointer;
+  .nft-preview {
+    position: relative; width: 100%; aspect-ratio: 1 / 1; border-radius: 14px;
+    overflow: hidden; display: flex; align-items: center; justify-content: center;
+    margin-bottom: 10px; border: 1px solid rgba(255,255,255,0.06);
   }
+  .nft-preview img { width: 82%; height: 82%; object-fit: contain; filter: drop-shadow(0 6px 12px rgba(0,0,0,0.45)); }
+  .nft-fallback { font-size: 54px; }
+  .nft-timer {
+    position: absolute; bottom: 6px; right: 6px; background: rgba(15, 11, 13, 0.85);
+    backdrop-filter: blur(4px); color: #e5e7eb; font-size: 10px; font-weight: 700;
+    padding: 3px 7px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.12);
+  }
+  .nft-title { font-weight: 800; font-size: 14px; color: #fff; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .nft-num { font-size: 12px; color: var(--muted); font-weight: 600; margin-top: 2px; margin-bottom: 10px; }
+  .nft-actions { display: flex; gap: 6px; align-items: center; }
+  .nft-price-btn {
+    flex: 1; background: linear-gradient(90deg, #dc2626, #b91c1c);
+    color: #fff; border: none; padding: 9px 6px; border-radius: 11px;
+    font-weight: 800; font-size: 14px; cursor: pointer; box-shadow: 0 4px 12px rgba(220,38,38,0.3);
+  }
+  .nft-view-btn {
+    width: 36px; height: 36px; background: var(--input); color: var(--silver);
+    border: 1px solid rgba(255,255,255,0.1); border-radius: 11px;
+    display: flex; align-items: center; justify-content: center; font-size: 15px; cursor: pointer; text-decoration: none;
+  }
+
   .bottom-nav {
     position: fixed; bottom: 12px; left: 14px; right: 14px;
     background: rgba(20, 16, 18, 0.94); backdrop-filter: blur(14px);
@@ -187,14 +206,15 @@
   const REVIEWS_LINK = "https://t.me/+ceX4V_62_5E5ODQy";
   const RATE = 0.90;
   const PACKS = { 50: 45, 75: 67, 100: 88, 250: 215, 500: 425, 1000: 840 };
-  const NFTS = [
-    { key: "cigar", icon: "🚬", name: "Vintage Cigar (3 дн.)", price: 250, url: "https://t.me/nft/VintageCigar-24199" },
-    { key: "cap", icon: "🧢", name: "Durov's Cap (3 дн.)", price: 350, url: "https://t.me/nft/DurovsCap-3951" },
-    { key: "pepe", icon: "🐸", name: "Plush Pepe (1 дн.)", price: 150, url: "https://t.me/nft/PlushPepe-2673" },
-    { key: "lolpop", icon: "🍭", name: "Lol Pop (3 дн.)", price: 60, url: "https://t.me/nft/LolPop-21340" },
-    { key: "bday", icon: "🕯", name: "B-Day Candle (3 дн.)", price: 65, url: "https://t.me/nft/BDayCandle-220466" },
-    { key: "santa", icon: "🎅", name: "Santa Hat (7 дн.)", price: 70, url: "https://t.me/nft/SantaHat-1373" }
+   const NFTS = [
+    { key: "cigar", slug: "VintageCigar-24199", icon: "🚬", name: "Vintage Cigar", num: "#24199", days: "3 дн.", price: 250, bg: "linear-gradient(135deg, #451a1a, #260d0d)" },
+    { key: "cap", slug: "DurovsCap-3951", icon: "🧢", name: "Durov's Cap", num: "#3951", days: "3 дн.", price: 350, bg: "linear-gradient(135deg, #1e293b, #0f172a)" },
+    { key: "pepe", slug: "PlushPepe-2673", icon: "🐸", name: "Plush Pepe", num: "#2673", days: "1 дн.", price: 150, bg: "linear-gradient(135deg, #164e33, #0b291a)" },
+    { key: "lolpop", slug: "LolPop-21340", icon: "🍭", name: "Lol Pop", num: "#21340", days: "3 дн.", price: 60, bg: "linear-gradient(135deg, #4c1d4b, #290e28)" },
+    { key: "bday", slug: "BDayCandle-220466", icon: "🕯", name: "B-Day Candle", num: "#220466", days: "3 дн.", price: 65, bg: "linear-gradient(135deg, #422006, #241103)" },
+    { key: "santa", slug: "SantaHat-1373", icon: "🎅", name: "Santa Hat", num: "#1373", days: "7 дн.", price: 70, bg: "linear-gradient(135deg, #450a0a, #240505)" }
   ];
+
 
   const user = tg && tg.initDataUnsafe ? tg.initDataUnsafe.user : null;
   if (user) {
@@ -243,32 +263,42 @@
     }
   }
 
-  const nftEl = document.getElementById('nft-list');
+    const nftEl = document.getElementById('nft-list');
   NFTS.forEach((item, idx) => {
+    const imgUrl = const imgUrl = 'https://nft.fragment.' + 'com/gift/' + item.slug.toLowerCase() + '.medium.jpg';
+    const tgUrl = const tgUrl = 'https://t.' + 'me/nft/' + item.slug;
     nftEl.innerHTML +=
       '<div class="nft-card">' +
-        '<div><div class="nft-icon">' + item.icon + '</div><div class="nft-name">' + item.name + '</div></div>' +
-        '<div><div class="nft-price">' + item.price + ' ₴</div><button class="nft-btn" onclick="openNftModal(' + idx + ')">Арендовать</button></div>' +
+        '<div>' +
+          '<div class="nft-preview" style="background:' + item.bg + ';" onclick="openNftModal(' + idx + ')">' +
+            '<img src="' + imgUrl + '" onerror="this.style.display=\'none\'; this.nextElementSibling.style.display=\'block\';">' +
+            '<div class="nft-fallback" style="display:none;">' + item.icon + '</div>' +
+            '<div class="nft-timer">' + item.days + ' 🔒</div>' +
+          '</div>' +
+          '<div class="nft-title">' + item.name + '</div>' +
+          '<div class="nft-num">' + item.num + '</div>' +
+        '</div>' +
+        '<div class="nft-actions">' +
+          '<button class="nft-price-btn" onclick="openNftModal(' + idx + ')">' + item.price + ' ₴</button>' +
+          '<a class="nft-view-btn" href="' + tgUrl + '" target="_blank" title="Открыть в Telegram">👁</a>' +
+        '</div>' +
       '</div>';
   });
 
   let selectedNft = null;
   function openNftModal(idx) {
     selectedNft = NFTS[idx];
-    document.getElementById('m-nft-name').innerText = selectedNft.name;
-    document.getElementById('m-nft-price').innerText = 'Стоимость аренды: ' + selectedNft.price + ' ₴';
+    document.getElementById('m-nft-name').innerText = selectedNft.name + ' ' + selectedNft.num;
+    document.getElementById('m-nft-price').innerText = 'Аренда (' + selectedNft.days + '): ' + selectedNft.price + ' ₴';
     const linkEl = document.getElementById('m-nft-link');
-    if (selectedNft.url) {
-      linkEl.href = selectedNft.url;
-      linkEl.classList.remove('hidden');
-    } else {
-      linkEl.classList.add('hidden');
-    }
+    linkEl.href = linkEl.href = 'https://t.' + 'me/nft/' + selectedNft.slug;
+    linkEl.classList.remove('hidden');
     if (user && user.username && !document.getElementById('nft-recipient').value) {
       document.getElementById('nft-recipient').value = '@' + user.username;
     }
     document.getElementById('nft-modal').classList.remove('hidden');
   }
+
 
   function closeModal() {
     document.getElementById('nft-modal').classList.add('hidden');
@@ -317,7 +347,7 @@
   }
 
   function sendOrderToBot(payload) {
-    const link = 'https://t.me' + BOT_USERNAME + '?start=' + payload;
+        const link = 'https://t.' + 'me/' + BOT_USERNAME + '?start=' + payload;
     if (tg && tg.openTelegramLink) {
       tg.openTelegramLink(link);
       tg.close();
