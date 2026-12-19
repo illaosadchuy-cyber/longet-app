@@ -138,8 +138,9 @@
 
 <div class="tabs">
   <div class="tab active" id="t-stars" onclick="switchTab('stars')">⭐ Stars</div>
-  <div class="tab" id="t-nft" onclick="switchTab('nft')">🚬 Аренда NFT</div>
-  <div class="tab" id="t-calc" onclick="switchTab('calc')">🧮 Калькулятор</div>
+  <div class="tab" id="t-nft" onclick="switchTab('nft')">🚬 Аренда</div>
+  <div class="tab" id="t-mrkt" onclick="switchTab('mrkt')">🛒 Маркет</div>
+  <div class="tab" id="t-calc" onclick="switchTab('calc')">🧮 Расчёт</div>
 </div>
 
 <div id="tab-stars" class="box">
@@ -158,7 +159,10 @@
 <div id="tab-nft" class="hidden">
   <div class="nft-grid" id="nft-list"></div>
 </div>
-
+<div id="tab-mrkt" class="hidden">
+  <div class="rate-info" id="mrkt-status" style="margin-bottom:10px;">⏳ Загрузка актуальных лотов MRKT...</div>
+  <div class="nft-grid" id="mrkt-list"></div>
+</div>
 <div id="tab-calc" class="box hidden">
   <div class="input-group">
     <input type="number" id="uah-input" placeholder="Введи сумму в гривнах (₴)" oninput="calcUah()">
@@ -327,15 +331,17 @@
     updatePrice();
   }
 
-  function switchTab(name) {
-    ['stars', 'nft', 'calc'].forEach(id => {
+   function switchTab(name) {
+    ['stars', 'nft', 'mrkt', 'calc'].forEach(id => {
       document.getElementById('tab-' + id).classList.add('hidden');
       document.getElementById('t-' + id).classList.remove('active');
-      document.getElementById('n-' + id).classList.remove('active');
+      const navEl = document.getElementById('n-' + id);
+      if (navEl) navEl.classList.remove('active');
     });
     document.getElementById('tab-' + name).classList.remove('hidden');
     document.getElementById('t-' + name).classList.add('active');
-    document.getElementById('n-' + name).classList.add('active');
+    const activeNav = document.getElementById('n-' + name);
+    if (activeNav) activeNav.classList.add('active');
   }
 
   function openReviews() {
@@ -361,12 +367,75 @@
     sendOrderToBot('stars_' + s + '_' + u);
   }
 
+  let isMrktOrder = false;
+
+  function openMrktModal(idx) {
+    const item = mrktItems[idx];
+    if (!item) return;
+    isMrktOrder = true;
+    selectedNft = { key: item.id.slice(0, 12), slug: item.slug, name: item.title, num: '#' + item.number, days: 'Покупка MRKT', price: item.price };
+    document.getElementById('m-nft-name').innerText = item.title + ' #' + item.number;
+    document.getElementById('m-nft-price').innerText = 'Покупка навсегда (MRKT): ' + item.price + ' ₴';
+    const linkEl = document.getElementById('m-nft-link');
+    linkEl.href = 'https://t.' + 'me/nft/' + item.slug;
+    linkEl.classList.remove('hidden');
+    if (user && user.username && !document.getElementById('nft-recipient').value) {
+      document.getElementById('nft-recipient').value = '@' + user.username;
+    }
+    document.getElementById('nft-modal').classList.remove('hidden');
+  }
+
   function confirmNftOrder() {
     if (!selectedNft) return;
     const rec = document.getElementById('nft-recipient').value.trim().replace(/^@/, '');
     if (!rec || rec.length < 3) return alert("Укажи @username или TON-адрес получателя!");
-    sendOrderToBot('nft_' + selectedNft.key + '_' + rec);
+    const prefix = isMrktOrder ? 'mrkt_' : 'nft_';
+    isMrktOrder = false;
+    sendOrderToBot(prefix + selectedNft.key + '_' + rec);
   }
+
+  let mrktItems = [];
+  async function loadMrkt() {
+    try {
+      const url = 'https://raw.githubusercontent.' + 'com/illaosadchuy-cyber/longet-app/main/mrkt.json?t=' + Date.now();
+      const res = await fetch(url);
+      if (!res.ok) throw new Error('Нет файла');
+      const data = await res.json();
+      mrktItems = data.items || [];
+      const el = document.getElementById('mrkt-list');
+      const st = document.getElementById('mrkt-status');
+      if (!mrktItems.length) {
+        st.innerText = 'Сейчас нет доступных лотов';
+        return;
+      }
+      st.innerHTML = '🔥 Актуальные NFT с MRKT (цены уже в ₴)';
+      el.innerHTML = '';
+      mrktItems.forEach((item, idx) => {
+        const imgUrl = 'https://nft.fragment.' + 'com/gift/' + item.slug.toLowerCase() + '.medium.jpg';
+        const tgUrl = 'https://t.' + 'me/nft/' + item.slug;
+        el.innerHTML +=
+          '<div class="nft-card">' +
+            '<div>' +
+              '<div class="nft-preview" style="background:linear-gradient(135deg, #2b1218, #14090c);" onclick="openMrktModal(' + idx + ')">' +
+                '<img src="' + imgUrl + '" onerror="this.style.display=\'none\'; this.nextElementSibling.style.display=\'block\';">' +
+                '<div class="nft-fallback" style="display:none;">🎁</div>' +
+                '<div class="nft-timer">' + (item.model || 'MRKT') + '</div>' +
+              '</div>' +
+              '<div class="nft-title">' + item.title + '</div>' +
+              '<div class="nft-num">#' + item.number + '</div>' +
+            '</div>' +
+            '<div class="nft-actions">' +
+              '<button class="nft-price-btn" onclick="openMrktModal(' + idx + ')">' + item.price + ' ₴</button>' +
+              '<a class="nft-view-btn" href="' + tgUrl + '" target="_blank" title="Открыть в Telegram">👁</a>' +
+            '</div>' +
+          '</div>';
+      });
+    } catch (e) {
+      document.getElementById('mrkt-status').innerText = '⚠️ Каталог MRKT обновляется...';
+    }
+  }
+  loadMrkt();
 </script>
+
 </body>
 </html>
