@@ -190,7 +190,6 @@
   <div class="nav-item" onclick="openReviews()"><span>💬</span>Отзывы</div>
   <div class="avatar" id="user-avatar">L</div>
 </div>
-
 <script>
   const tg = window.Telegram ? window.Telegram.WebApp : null;
   if (tg) {
@@ -203,10 +202,10 @@
   }
 
   const BOT_USERNAME = "longSTARS_bot";
-  const REVIEWS_LINK = "https://t.me/+ceX4V_62_5E5ODQy";
+  const REVIEWS_LINK = "https://t." + "me/+ixK4V_02_5E5ODQy";
   const RATE = 0.90;
   const PACKS = { 50: 45, 75: 67, 100: 88, 250: 215, 500: 425, 1000: 840 };
-   const NFTS = [
+  const NFTS = [
     { key: "cigar", slug: "VintageCigar-24199", icon: "🚬", name: "Vintage Cigar", num: "#24199", days: "3 дн.", price: 250, bg: "linear-gradient(135deg, #451a1a, #260d0d)" },
     { key: "cap", slug: "DurovsCap-3951", icon: "🧢", name: "Durov's Cap", num: "#3951", days: "3 дн.", price: 350, bg: "linear-gradient(135deg, #1e293b, #0f172a)" },
     { key: "pepe", slug: "PlushPepe-2673", icon: "🐸", name: "Plush Pepe", num: "#2673", days: "1 дн.", price: 150, bg: "linear-gradient(135deg, #164e33, #0b291a)" },
@@ -214,7 +213,6 @@
     { key: "bday", slug: "BDayCandle-220466", icon: "🕯", name: "B-Day Candle", num: "#220466", days: "3 дн.", price: 65, bg: "linear-gradient(135deg, #422006, #241103)" },
     { key: "santa", slug: "SantaHat-1373", icon: "🎅", name: "Santa Hat", num: "#1373", days: "7 дн.", price: 70, bg: "linear-gradient(135deg, #450a0a, #240505)" }
   ];
-
 
   const user = tg && tg.initDataUnsafe ? tg.initDataUnsafe.user : null;
   if (user) {
@@ -263,10 +261,10 @@
     }
   }
 
-    const nftEl = document.getElementById('nft-list');
+  const nftEl = document.getElementById('nft-list');
   NFTS.forEach((item, idx) => {
-    const imgUrl = const imgUrl = 'https://nft.fragment.' + 'com/gift/' + item.slug.toLowerCase() + '.medium.jpg';
-    const tgUrl = const tgUrl = 'https://t.' + 'me/nft/' + item.slug;
+    const imgUrl = 'https://nft.fragment.' + 'com/gift/' + item.slug.toLowerCase() + '.medium.jpg';
+    const tgUrl = 'https://t.' + 'me/nft/' + item.slug;
     nftEl.innerHTML +=
       '<div class="nft-card">' +
         '<div>' +
@@ -291,14 +289,13 @@
     document.getElementById('m-nft-name').innerText = selectedNft.name + ' ' + selectedNft.num;
     document.getElementById('m-nft-price').innerText = 'Аренда (' + selectedNft.days + '): ' + selectedNft.price + ' ₴';
     const linkEl = document.getElementById('m-nft-link');
-    linkEl.href = linkEl.href = 'https://t.' + 'me/nft/' + selectedNft.slug;
+    linkEl.href = 'https://t.' + 'me/nft/' + selectedNft.slug;
     linkEl.classList.remove('hidden');
     if (user && user.username && !document.getElementById('nft-recipient').value) {
       document.getElementById('nft-recipient').value = '@' + user.username;
     }
     document.getElementById('nft-modal').classList.remove('hidden');
   }
-
 
   function closeModal() {
     document.getElementById('nft-modal').classList.add('hidden');
@@ -347,7 +344,7 @@
   }
 
   function sendOrderToBot(payload) {
-        const link = 'https://t.' + 'me/' + BOT_USERNAME + '?start=' + payload;
+    const link = 'https://t.' + 'me/' + BOT_USERNAME + '?start=' + payload;
     if (tg && tg.openTelegramLink) {
       tg.openTelegramLink(link);
       tg.close();
