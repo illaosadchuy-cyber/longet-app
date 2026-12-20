@@ -111,16 +111,6 @@
       "price": 293
     },
     {
-      "id": "a4d98c6a-a548-4b13-81ba-f5cc92f73e90",
-      "slug": "LunarSnake-169236",
-      "title": "Lunar Snake",
-      "number": 169236,
-      "model": "Water Snake",
-      "backdrop": "Cappuccino",
-      "ton": 7.35,
-      "price": 293
-    },
-    {
       "id": "bfd788b2-29d8-4636-8e60-ba9ed4abddea",
       "slug": "InstantRamen-326417",
       "title": "Instant Ramen",
@@ -138,7 +128,7 @@
       "model": "Sticky Sweet",
       "backdrop": "Old Gold",
       "ton": 7.36,
-      "price": 293
+      "price": 294
     },
     {
       "id": "0857a606-422b-433b-a2ce-0d8b5f018f60",
@@ -177,16 +167,6 @@
       "number": 11326,
       "model": "Purple",
       "backdrop": "Shamrock Green",
-      "ton": 7.37,
-      "price": 294
-    },
-    {
-      "id": "3d4d5e93-f07a-40c2-bd0d-d208305ab64d",
-      "slug": "LunarSnake-93457",
-      "title": "Lunar Snake",
-      "number": 93457,
-      "model": "Rosepepper",
-      "backdrop": "French Blue",
       "ton": 7.37,
       "price": 294
     },
@@ -237,6 +217,26 @@
       "number": 117951,
       "model": "Polarized",
       "backdrop": "Caramel",
+      "ton": 7.37,
+      "price": 294
+    },
+    {
+      "id": "8e76dd4e-c88e-491e-96cf-541822fd89dd",
+      "slug": "InstantRamen-380543",
+      "title": "Instant Ramen",
+      "number": 380543,
+      "model": "Shrimp",
+      "backdrop": "Dark Green",
+      "ton": 7.37,
+      "price": 294
+    },
+    {
+      "id": "93ba7df0-bf35-4c38-bc6e-26faed30973a",
+      "slug": "LunarSnake-193929",
+      "title": "Lunar Snake",
+      "number": 193929,
+      "model": "Bear Paw",
+      "backdrop": "Persimmon",
       "ton": 7.37,
       "price": 294
     }
