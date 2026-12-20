@@ -8,17 +8,7 @@
       "model": "Red Cheddar",
       "backdrop": "Navy Blue",
       "ton": 7.34,
-      "price": 294
-    },
-    {
-      "id": "61c29871-6066-46b2-91ae-76931de2498c",
-      "slug": "ChillFlame-369609",
-      "title": "Chill Flame",
-      "number": 369609,
-      "model": "Ionic Column",
-      "backdrop": "Lemongrass",
-      "ton": 7.34,
-      "price": 294
+      "price": 293
     },
     {
       "id": "79e33da6-47bb-4e27-874c-9ba719d3bfb8",
@@ -28,7 +18,7 @@
       "model": "Chicken",
       "backdrop": "Silver Blue",
       "ton": 7.34,
-      "price": 294
+      "price": 293
     },
     {
       "id": "79fcf328-5f9c-4ae9-9e45-d34f8f69ee08",
@@ -38,7 +28,7 @@
       "model": "Broth Pack",
       "backdrop": "Jade Green",
       "ton": 7.34,
-      "price": 294
+      "price": 293
     },
     {
       "id": "99de0e4a-6494-467d-9b1a-d5aabd682458",
@@ -48,7 +38,7 @@
       "model": "Cobra Noir",
       "backdrop": "Sky Blue",
       "ton": 7.34,
-      "price": 294
+      "price": 293
     },
     {
       "id": "bb811601-312c-415f-bb01-36aa2cd8b4cb",
@@ -58,7 +48,7 @@
       "model": "Lego",
       "backdrop": "Desert Sand",
       "ton": 7.34,
-      "price": 294
+      "price": 293
     },
     {
       "id": "bc041284-265e-4819-bb1c-2b2a77f61da0",
@@ -68,7 +58,7 @@
       "model": "Banded Boa",
       "backdrop": "Rosewood",
       "ton": 7.34,
-      "price": 294
+      "price": 293
     },
     {
       "id": "c2845ce9-d085-4d76-b9cc-4a53c6a59a64",
@@ -78,7 +68,7 @@
       "model": "Lizard",
       "backdrop": "Carrot Juice",
       "ton": 7.34,
-      "price": 294
+      "price": 293
     },
     {
       "id": "c72a8940-c0cd-4375-bc9c-a66820f47974",
@@ -88,7 +78,7 @@
       "model": "Emerald",
       "backdrop": "Copper",
       "ton": 7.34,
-      "price": 294
+      "price": 293
     },
     {
       "id": "cc8bd3db-461e-4870-b98e-f4da47a77d28",
@@ -98,7 +88,7 @@
       "model": "Candy Stripe",
       "backdrop": "Mint Green",
       "ton": 7.34,
-      "price": 294
+      "price": 293
     },
     {
       "id": "d1777a8b-de35-44e9-940b-2ff3babec14d",
@@ -108,17 +98,7 @@
       "model": "Fantasy",
       "backdrop": "Ranger Green",
       "ton": 7.34,
-      "price": 294
-    },
-    {
-      "id": "f541d2a1-27fe-4433-b41f-3819f0347580",
-      "slug": "LolPop-33849",
-      "title": "Lol Pop",
-      "number": 33849,
-      "model": "Cucumber",
-      "backdrop": "Pacific Green",
-      "ton": 7.34,
-      "price": 294
+      "price": 293
     },
     {
       "id": "2beed99a-c139-4030-bbbb-d57f1d94d372",
@@ -167,16 +147,6 @@
       "number": 117951,
       "model": "Polarized",
       "backdrop": "Caramel",
-      "ton": 7.35,
-      "price": 294
-    },
-    {
-      "id": "971b6afc-4df3-4753-9ea1-5938ee0735fa",
-      "slug": "LolPop-398736",
-      "title": "Lol Pop",
-      "number": 398736,
-      "model": "Mandarin Ice",
-      "backdrop": "Roman Silver",
       "ton": 7.35,
       "price": 294
     },
@@ -237,6 +207,36 @@
       "number": 202298,
       "model": "Fallen Star",
       "backdrop": "Turquoise",
+      "ton": 7.35,
+      "price": 294
+    },
+    {
+      "id": "c237df66-2a99-417f-a357-e2a688c32e3e",
+      "slug": "SnakeBox-113751",
+      "title": "Snake Box",
+      "number": 113751,
+      "model": "Polka Dot",
+      "backdrop": "Electric Indigo",
+      "ton": 7.35,
+      "price": 294
+    },
+    {
+      "id": "c922e3be-7638-41b4-a752-64300abd05f6",
+      "slug": "LunarSnake-130938",
+      "title": "Lunar Snake",
+      "number": 130938,
+      "model": "Polarized",
+      "backdrop": "Caramel",
+      "ton": 7.35,
+      "price": 294
+    },
+    {
+      "id": "cf7f5934-d428-48ea-8bdf-2e4dbf07a359",
+      "slug": "LunarSnake-28337",
+      "title": "Lunar Snake",
+      "number": 28337,
+      "model": "Albino",
+      "backdrop": "Pacific Green",
       "ton": 7.35,
       "price": 294
     }
