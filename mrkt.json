@@ -161,16 +161,6 @@
       "price": 293
     },
     {
-      "id": "06c89498-585f-49b4-bb9c-e5ebecb24f69",
-      "slug": "LunarSnake-133216",
-      "title": "Lunar Snake",
-      "number": 133216,
-      "model": "Wood Snake",
-      "backdrop": "Lavender",
-      "ton": 7.37,
-      "price": 293
-    },
-    {
       "id": "0857a606-422b-433b-a2ce-0d8b5f018f60",
       "slug": "LunarSnake-141219",
       "title": "Lunar Snake",
@@ -187,16 +177,6 @@
       "number": 40147,
       "model": "Sunshine",
       "backdrop": "Neon Blue",
-      "ton": 7.37,
-      "price": 293
-    },
-    {
-      "id": "17d7ab65-b4cf-4f16-b3ca-8095b6a7ddc0",
-      "slug": "SnakeBox-189904",
-      "title": "Snake Box",
-      "number": 189904,
-      "model": "Sunshine",
-      "backdrop": "Grape",
       "ton": 7.37,
       "price": 293
     },
@@ -237,6 +217,26 @@
       "number": 97303,
       "model": "Bacon",
       "backdrop": "Cappuccino",
+      "ton": 7.37,
+      "price": 293
+    },
+    {
+      "id": "56d93933-1055-4f08-8f03-7c179efa502f",
+      "slug": "LunarSnake-165085",
+      "title": "Lunar Snake",
+      "number": 165085,
+      "model": "Sun Serpent",
+      "backdrop": "Shamrock Green",
+      "ton": 7.37,
+      "price": 293
+    },
+    {
+      "id": "68057076-bb31-4a61-9161-49a29e88b55b",
+      "slug": "WhipCupcake-171280",
+      "title": "Whip Cupcake",
+      "number": 171280,
+      "model": "Fantastic Four",
+      "backdrop": "Hunter Green",
       "ton": 7.37,
       "price": 293
     }
