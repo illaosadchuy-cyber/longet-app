@@ -81,16 +81,6 @@
       "price": 295
     },
     {
-      "id": "c4e2c368-45fe-4a35-9126-62d6b3f9fc63",
-      "slug": "InstantRamen-326580",
-      "title": "Instant Ramen",
-      "number": 326580,
-      "model": "Bacon",
-      "backdrop": "Electric Indigo",
-      "ton": 7.34,
-      "price": 295
-    },
-    {
       "id": "cc8bd3db-461e-4870-b98e-f4da47a77d28",
       "slug": "LunarSnake-170974",
       "title": "Lunar Snake",
@@ -111,6 +101,26 @@
       "price": 295
     },
     {
+      "id": "0c9f4a6e-0f65-48f7-ad60-87aad4ca8203",
+      "slug": "SnakeBox-34369",
+      "title": "Snake Box",
+      "number": 34369,
+      "model": "Scarlet Gold",
+      "backdrop": "Grape",
+      "ton": 7.35,
+      "price": 295
+    },
+    {
+      "id": "68e788a0-0dd3-4488-8a91-412b3ce7ae7c",
+      "slug": "ViceCream-219617",
+      "title": "Vice Cream",
+      "number": 219617,
+      "model": "Birthday",
+      "backdrop": "Feldgrau",
+      "ton": 7.35,
+      "price": 295
+    },
+    {
       "id": "863e463b-ed49-43d4-bfc0-a335940ae24b",
       "slug": "SnakeBox-186727",
       "title": "Snake Box",
@@ -127,6 +137,16 @@
       "number": 326417,
       "model": "Seafood",
       "backdrop": "Grape",
+      "ton": 7.35,
+      "price": 295
+    },
+    {
+      "id": "f3443618-e6ce-4798-938b-8b09188a51b1",
+      "slug": "SnakeBox-68395",
+      "title": "Snake Box",
+      "number": 68395,
+      "model": "Bluebell",
+      "backdrop": "Chocolate",
       "ton": 7.35,
       "price": 295
     },
@@ -211,32 +231,12 @@
       "price": 296
     },
     {
-      "id": "822a67ff-c599-48e0-80c6-fc3ad61af85c",
-      "slug": "ChillFlame-206973",
-      "title": "Chill Flame",
-      "number": 206973,
-      "model": "Eternal Flame",
-      "backdrop": "Burnt Sienna",
-      "ton": 7.37,
-      "price": 296
-    },
-    {
-      "id": "8864abbe-f701-47f2-8fbd-b5b076f6e308",
-      "slug": "LunarSnake-117951",
+      "id": "7fde161c-b0ec-4f07-a211-10983c4e3d8e",
+      "slug": "LunarSnake-153826",
       "title": "Lunar Snake",
-      "number": 117951,
-      "model": "Polarized",
-      "backdrop": "Caramel",
-      "ton": 7.37,
-      "price": 296
-    },
-    {
-      "id": "9d492fb1-eec1-4954-94c8-bae4f418c0bc",
-      "slug": "LunarSnake-137982",
-      "title": "Lunar Snake",
-      "number": 137982,
-      "model": "Copperhead",
-      "backdrop": "Azure Blue",
+      "number": 153826,
+      "model": "Red Cheddar",
+      "backdrop": "Carrot Juice",
       "ton": 7.37,
       "price": 296
     }
