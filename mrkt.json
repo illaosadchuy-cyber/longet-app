@@ -11,6 +11,16 @@
       "price": 295
     },
     {
+      "id": "92a4d345-424e-4dbf-b760-e6a8da3ee0d6",
+      "slug": "SnakeBox-7544",
+      "title": "Snake Box",
+      "number": 7544,
+      "model": "Lemonade",
+      "backdrop": "Light Olive",
+      "ton": 7.34,
+      "price": 295
+    },
+    {
       "id": "a3fcd135-cb88-41ca-86bc-172dc36c40f4",
       "slug": "ChillFlame-412899",
       "title": "Chill Flame",
@@ -118,7 +128,7 @@
       "model": "Sticky Sweet",
       "backdrop": "Old Gold",
       "ton": 7.36,
-      "price": 295
+      "price": 296
     },
     {
       "id": "0857a606-422b-433b-a2ce-0d8b5f018f60",
@@ -137,16 +147,6 @@
       "number": 40147,
       "model": "Sunshine",
       "backdrop": "Neon Blue",
-      "ton": 7.37,
-      "price": 296
-    },
-    {
-      "id": "1aa0413f-c5fa-44cf-9789-aca8d6ec092a",
-      "slug": "LunarSnake-84733",
-      "title": "Lunar Snake",
-      "number": 84733,
-      "model": "Dark Rattle",
-      "backdrop": "Rosewood",
       "ton": 7.37,
       "price": 296
     },
@@ -231,12 +231,12 @@
       "price": 296
     },
     {
-      "id": "986ddf11-6b46-4c7d-829e-c8fd6a59c913",
-      "slug": "PoolFloat-129876",
-      "title": "Pool Float",
-      "number": 129876,
-      "model": "Leonardo",
-      "backdrop": "Tactical Pine",
+      "id": "9d492fb1-eec1-4954-94c8-bae4f418c0bc",
+      "slug": "LunarSnake-137982",
+      "title": "Lunar Snake",
+      "number": 137982,
+      "model": "Copperhead",
+      "backdrop": "Azure Blue",
       "ton": 7.37,
       "price": 296
     }
