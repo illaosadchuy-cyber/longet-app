@@ -1,16 +1,6 @@
 {
   "items": [
     {
-      "id": "2076941a-ae0e-4c95-a22d-10f36758f623",
-      "slug": "SnakeBox-34937",
-      "title": "Snake Box",
-      "number": 34937,
-      "model": "Seashore",
-      "backdrop": "Raspberry",
-      "ton": 7.34,
-      "price": 1943
-    },
-    {
       "id": "5f418fef-e9f7-47a6-9acd-c28e7f5f0ef5",
       "slug": "ChillFlame-84209",
       "title": "Chill Flame",
@@ -18,7 +8,7 @@
       "model": "Druid Flame",
       "backdrop": "Emerald",
       "ton": 7.34,
-      "price": 1943
+      "price": 290
     },
     {
       "id": "79e33da6-47bb-4e27-874c-9ba719d3bfb8",
@@ -28,7 +18,7 @@
       "model": "Chicken",
       "backdrop": "Silver Blue",
       "ton": 7.34,
-      "price": 1943
+      "price": 290
     },
     {
       "id": "79fcf328-5f9c-4ae9-9e45-d34f8f69ee08",
@@ -38,7 +28,7 @@
       "model": "Broth Pack",
       "backdrop": "Jade Green",
       "ton": 7.34,
-      "price": 1943
+      "price": 290
     },
     {
       "id": "7e6ac36d-5ee2-4c4d-989f-8766cf12d889",
@@ -48,17 +38,7 @@
       "model": "Spark Plug",
       "backdrop": "Copper",
       "ton": 7.34,
-      "price": 1943
-    },
-    {
-      "id": "a813e328-423b-4428-b2b1-da0ffc72344a",
-      "slug": "InstantRamen-160594",
-      "title": "Instant Ramen",
-      "number": 160594,
-      "model": "Broth Pack",
-      "backdrop": "Ivory White",
-      "ton": 7.34,
-      "price": 1943
+      "price": 290
     },
     {
       "id": "bb811601-312c-415f-bb01-36aa2cd8b4cb",
@@ -68,7 +48,7 @@
       "model": "Lego",
       "backdrop": "Desert Sand",
       "ton": 7.34,
-      "price": 1943
+      "price": 290
     },
     {
       "id": "bc041284-265e-4819-bb1c-2b2a77f61da0",
@@ -78,7 +58,17 @@
       "model": "Banded Boa",
       "backdrop": "Rosewood",
       "ton": 7.34,
-      "price": 1943
+      "price": 290
+    },
+    {
+      "id": "bdb5d960-38a3-4120-9019-b009b88356c4",
+      "slug": "ViceCream-409361",
+      "title": "Vice Cream",
+      "number": 409361,
+      "model": "Choco Cone",
+      "backdrop": "Chestnut",
+      "ton": 7.34,
+      "price": 290
     },
     {
       "id": "c72a8940-c0cd-4375-bc9c-a66820f47974",
@@ -88,7 +78,7 @@
       "model": "Emerald",
       "backdrop": "Copper",
       "ton": 7.34,
-      "price": 1943
+      "price": 290
     },
     {
       "id": "d1777a8b-de35-44e9-940b-2ff3babec14d",
@@ -98,7 +88,7 @@
       "model": "Fantasy",
       "backdrop": "Ranger Green",
       "ton": 7.34,
-      "price": 1943
+      "price": 290
     },
     {
       "id": "35113e0c-d52b-4d24-90df-30f922675b8f",
@@ -108,17 +98,7 @@
       "model": "Cherry On Top",
       "backdrop": "Roman Silver",
       "ton": 7.35,
-      "price": 1946
-    },
-    {
-      "id": "9d492fb1-eec1-4954-94c8-bae4f418c0bc",
-      "slug": "LunarSnake-137982",
-      "title": "Lunar Snake",
-      "number": 137982,
-      "model": "Copperhead",
-      "backdrop": "Azure Blue",
-      "ton": 7.35,
-      "price": 1946
+      "price": 291
     },
     {
       "id": "a4d6953b-33f6-40b3-ae68-4d958d3af789",
@@ -128,7 +108,7 @@
       "model": "Raspberry",
       "backdrop": "French Blue",
       "ton": 7.35,
-      "price": 1946
+      "price": 291
     },
     {
       "id": "b692c594-d719-4674-a718-28b0cb6198e1",
@@ -138,7 +118,7 @@
       "model": "Scoopzilla",
       "backdrop": "Lemongrass",
       "ton": 7.35,
-      "price": 1946
+      "price": 291
     },
     {
       "id": "bfd788b2-29d8-4636-8e60-ba9ed4abddea",
@@ -148,17 +128,7 @@
       "model": "Seafood",
       "backdrop": "Grape",
       "ton": 7.35,
-      "price": 1946
-    },
-    {
-      "id": "c922e3be-7638-41b4-a752-64300abd05f6",
-      "slug": "LunarSnake-130938",
-      "title": "Lunar Snake",
-      "number": 130938,
-      "model": "Polarized",
-      "backdrop": "Caramel",
-      "ton": 7.35,
-      "price": 1946
+      "price": 291
     },
     {
       "id": "cccef229-df0e-4786-8ff3-7181ed32ec40",
@@ -168,7 +138,7 @@
       "model": "Porcelain",
       "backdrop": "Mystic Pearl",
       "ton": 7.35,
-      "price": 1946
+      "price": 291
     },
     {
       "id": "e8ffdf7c-732d-475f-a1c6-e54bcd0122c6",
@@ -178,7 +148,7 @@
       "model": "Fallen Star",
       "backdrop": "Amber",
       "ton": 7.35,
-      "price": 1946
+      "price": 291
     },
     {
       "id": "f19402eb-ce4b-422a-9408-732573195d41",
@@ -188,17 +158,17 @@
       "model": "Golden Sky",
       "backdrop": "Desert Sand",
       "ton": 7.35,
-      "price": 1946
+      "price": 291
     },
     {
-      "id": "441a2625-e98b-4f6e-9281-40ecdff2f662",
-      "slug": "PoolFloat-83094",
-      "title": "Pool Float",
-      "number": 83094,
-      "model": "Alpaca",
-      "backdrop": "English Violet",
+      "id": "08ac159f-2dc6-4911-836a-e09aa62d23eb",
+      "slug": "InstantRamen-102679",
+      "title": "Instant Ramen",
+      "number": 102679,
+      "model": "Spicy Beef",
+      "backdrop": "Emerald",
       "ton": 7.37,
-      "price": 1951
+      "price": 291
     },
     {
       "id": "a0de3dd9-1b9e-493d-ba59-6b09bd4ca3af",
@@ -208,7 +178,7 @@
       "model": "Trio Scoop",
       "backdrop": "Burgundy",
       "ton": 7.37,
-      "price": 1951
+      "price": 291
     },
     {
       "id": "f6a9d68d-3788-4d65-9232-01438481b53b",
@@ -218,7 +188,7 @@
       "model": "Berry Split",
       "backdrop": "Mystic Pearl",
       "ton": 7.37,
-      "price": 1951
+      "price": 291
     },
     {
       "id": "fb4fe06e-d177-4f2f-aa23-47003bcd26ed",
@@ -228,7 +198,7 @@
       "model": "Stardust",
       "backdrop": "Amber",
       "ton": 7.37,
-      "price": 1951
+      "price": 291
     },
     {
       "id": "00f902ae-f641-4083-bb35-9bec1ba8cf51",
@@ -238,7 +208,37 @@
       "model": "Green Flakes",
       "backdrop": "Orange",
       "ton": 7.38,
-      "price": 1954
+      "price": 292
+    },
+    {
+      "id": "143a7471-3426-4df7-bba6-e52616450e86",
+      "slug": "MirageLamp-50449",
+      "title": "Mirage Lamp",
+      "number": 50449,
+      "model": "Fiery Leaf",
+      "backdrop": "Feldgrau",
+      "ton": 7.38,
+      "price": 292
+    },
+    {
+      "id": "145121e5-a885-4c6d-8c31-a72d4233e94e",
+      "slug": "LunarSnake-203792",
+      "title": "Lunar Snake",
+      "number": 203792,
+      "model": "Crimson Jade",
+      "backdrop": "Chestnut",
+      "ton": 7.38,
+      "price": 292
+    },
+    {
+      "id": "15df83ee-ab50-4774-ad4c-690fd1640d12",
+      "slug": "LunarSnake-186392",
+      "title": "Lunar Snake",
+      "number": 186392,
+      "model": "Yellow Cobra",
+      "backdrop": "Sky Blue",
+      "ton": 7.38,
+      "price": 292
     }
   ]
 }
