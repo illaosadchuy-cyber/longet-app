@@ -121,16 +121,6 @@
       "price": 293
     },
     {
-      "id": "68057076-bb31-4a61-9161-49a29e88b55b",
-      "slug": "WhipCupcake-171280",
-      "title": "Whip Cupcake",
-      "number": 171280,
-      "model": "Fantastic Four",
-      "backdrop": "Hunter Green",
-      "ton": 7.37,
-      "price": 293
-    },
-    {
       "id": "77627314-dd2b-46b3-97f6-69e1b4bc8193",
       "slug": "IceCream-146863",
       "title": "Ice Cream",
@@ -157,16 +147,6 @@
       "number": 117951,
       "model": "Polarized",
       "backdrop": "Caramel",
-      "ton": 7.37,
-      "price": 293
-    },
-    {
-      "id": "8e76dd4e-c88e-491e-96cf-541822fd89dd",
-      "slug": "InstantRamen-380543",
-      "title": "Instant Ramen",
-      "number": 380543,
-      "model": "Shrimp",
-      "backdrop": "Dark Green",
       "ton": 7.37,
       "price": 293
     },
@@ -221,22 +201,42 @@
       "price": 293
     },
     {
-      "id": "bb5d9509-4b77-4d24-9b69-d767dce56612",
-      "slug": "WhipCupcake-64647",
-      "title": "Whip Cupcake",
-      "number": 64647,
-      "model": "High Five",
-      "backdrop": "Neon Blue",
-      "ton": 7.37,
-      "price": 293
-    },
-    {
       "id": "c1abaf48-4b73-40c8-98c4-421d11f5fe59",
       "slug": "LunarSnake-202298",
       "title": "Lunar Snake",
       "number": 202298,
       "model": "Fallen Star",
       "backdrop": "Turquoise",
+      "ton": 7.37,
+      "price": 293
+    },
+    {
+      "id": "cccd4680-d6bf-47a3-bfce-3b3348c00759",
+      "slug": "ChillFlame-3389",
+      "title": "Chill Flame",
+      "number": 3389,
+      "model": "Tribal Totem",
+      "backdrop": "English Violet",
+      "ton": 7.37,
+      "price": 293
+    },
+    {
+      "id": "d625ae76-1d78-4606-9cda-9ac36c4d6445",
+      "slug": "SnakeBox-41405",
+      "title": "Snake Box",
+      "number": 41405,
+      "model": "Red Dash",
+      "backdrop": "Turquoise",
+      "ton": 7.37,
+      "price": 293
+    },
+    {
+      "id": "d76a6cba-896a-4094-b9ab-29479e79d295",
+      "slug": "WhipCupcake-152823",
+      "title": "Whip Cupcake",
+      "number": 152823,
+      "model": "Heaven Seven",
+      "backdrop": "Desert Sand",
       "ton": 7.37,
       "price": 293
     }
