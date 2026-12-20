@@ -41,16 +41,6 @@
       "price": 291
     },
     {
-      "id": "7b6c70a7-42c8-42b9-a194-08d81ccf85f9",
-      "slug": "SnakeBox-1066",
-      "title": "Snake Box",
-      "number": 1066,
-      "model": "Popcorn",
-      "backdrop": "Pistachio",
-      "ton": 7.34,
-      "price": 291
-    },
-    {
       "id": "99de0e4a-6494-467d-9b1a-d5aabd682458",
       "slug": "SnakeBox-38623",
       "title": "Snake Box",
@@ -81,16 +71,6 @@
       "price": 291
     },
     {
-      "id": "c2845ce9-d085-4d76-b9cc-4a53c6a59a64",
-      "slug": "PoolFloat-173247",
-      "title": "Pool Float",
-      "number": 173247,
-      "model": "Lizard",
-      "backdrop": "Carrot Juice",
-      "ton": 7.34,
-      "price": 291
-    },
-    {
       "id": "c72a8940-c0cd-4375-bc9c-a66820f47974",
       "slug": "SnakeBox-4931",
       "title": "Snake Box",
@@ -117,16 +97,6 @@
       "number": 108807,
       "model": "Fantasy",
       "backdrop": "Ranger Green",
-      "ton": 7.34,
-      "price": 291
-    },
-    {
-      "id": "f3443618-e6ce-4798-938b-8b09188a51b1",
-      "slug": "SnakeBox-68395",
-      "title": "Snake Box",
-      "number": 68395,
-      "model": "Bluebell",
-      "backdrop": "Chocolate",
       "ton": 7.34,
       "price": 291
     },
@@ -237,6 +207,36 @@
       "number": 28337,
       "model": "Albino",
       "backdrop": "Pacific Green",
+      "ton": 7.35,
+      "price": 292
+    },
+    {
+      "id": "e79a49d6-d346-4378-9b7d-253f49e67079",
+      "slug": "SnakeBox-29303",
+      "title": "Snake Box",
+      "number": 29303,
+      "model": "Secret Santa",
+      "backdrop": "Pine Green",
+      "ton": 7.35,
+      "price": 292
+    },
+    {
+      "id": "e8ffdf7c-732d-475f-a1c6-e54bcd0122c6",
+      "slug": "LunarSnake-166906",
+      "title": "Lunar Snake",
+      "number": 166906,
+      "model": "Fallen Star",
+      "backdrop": "Amber",
+      "ton": 7.35,
+      "price": 292
+    },
+    {
+      "id": "f907fff0-508c-400a-abed-7ce4fc1d235c",
+      "slug": "LunarSnake-74412",
+      "title": "Lunar Snake",
+      "number": 74412,
+      "model": "Crimson Jade",
+      "backdrop": "Moonstone",
       "ton": 7.35,
       "price": 292
     }
