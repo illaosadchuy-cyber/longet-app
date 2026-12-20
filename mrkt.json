@@ -1,26 +1,6 @@
 {
   "items": [
     {
-      "id": "560a947e-aa3a-4a6f-9384-d7107725a18a",
-      "slug": "ChillFlame-147751",
-      "title": "Chill Flame",
-      "number": 147751,
-      "model": "Royal Goblet",
-      "backdrop": "Dark Lilac",
-      "ton": 7.33,
-      "price": 289
-    },
-    {
-      "id": "7fde161c-b0ec-4f07-a211-10983c4e3d8e",
-      "slug": "LunarSnake-153826",
-      "title": "Lunar Snake",
-      "number": 153826,
-      "model": "Red Cheddar",
-      "backdrop": "Carrot Juice",
-      "ton": 7.33,
-      "price": 289
-    },
-    {
       "id": "67aa7935-54fa-4307-a64f-f23e5e87d5d7",
       "slug": "ChillFlame-320216",
       "title": "Chill Flame",
@@ -87,6 +67,16 @@
       "number": 77530,
       "model": "Lego",
       "backdrop": "Desert Sand",
+      "ton": 7.34,
+      "price": 290
+    },
+    {
+      "id": "bff28d0e-0cc1-49bd-9f62-5eca6bd5737a",
+      "slug": "ChillFlame-27136",
+      "title": "Chill Flame",
+      "number": 27136,
+      "model": "Tiki Torch",
+      "backdrop": "Electric Indigo",
       "ton": 7.34,
       "price": 290
     },
@@ -201,16 +191,6 @@
       "price": 290
     },
     {
-      "id": "bff28d0e-0cc1-49bd-9f62-5eca6bd5737a",
-      "slug": "ChillFlame-27136",
-      "title": "Chill Flame",
-      "number": 27136,
-      "model": "Tiki Torch",
-      "backdrop": "Electric Indigo",
-      "ton": 7.35,
-      "price": 290
-    },
-    {
       "id": "e79a49d6-d346-4378-9b7d-253f49e67079",
       "slug": "SnakeBox-29303",
       "title": "Snake Box",
@@ -238,6 +218,26 @@
       "model": "Leonardo",
       "backdrop": "Roman Silver",
       "ton": 7.36,
+      "price": 291
+    },
+    {
+      "id": "0f773cab-5bd1-4da0-9829-770781f0177c",
+      "slug": "SnakeBox-40147",
+      "title": "Snake Box",
+      "number": 40147,
+      "model": "Sunshine",
+      "backdrop": "Neon Blue",
+      "ton": 7.37,
+      "price": 291
+    },
+    {
+      "id": "17d7ab65-b4cf-4f16-b3ca-8095b6a7ddc0",
+      "slug": "SnakeBox-189904",
+      "title": "Snake Box",
+      "number": 189904,
+      "model": "Sunshine",
+      "backdrop": "Grape",
+      "ton": 7.37,
       "price": 291
     }
   ]
