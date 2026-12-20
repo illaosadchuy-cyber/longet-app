@@ -1,16 +1,6 @@
 {
   "items": [
     {
-      "id": "bd784213-72d9-44d3-84cc-2ed146e0a4b9",
-      "slug": "LolPop-286005",
-      "title": "Lol Pop",
-      "number": 286005,
-      "model": "Iced Latte",
-      "backdrop": "Orange",
-      "ton": 7.33,
-      "price": 292
-    },
-    {
       "id": "eeef0f3b-9bbb-4750-a0d5-6568e60c69e0",
       "slug": "SnakeBox-52991",
       "title": "Snake Box",
@@ -101,32 +91,12 @@
       "price": 293
     },
     {
-      "id": "c82c390d-de61-4625-a7a4-6e500ef450a9",
-      "slug": "ChillFlame-81313",
-      "title": "Chill Flame",
-      "number": 81313,
-      "model": "Tribal Totem",
-      "backdrop": "Camo Green",
-      "ton": 7.34,
-      "price": 293
-    },
-    {
       "id": "c8ca6696-cdb6-4cbf-a58a-36abfa3b7eb5",
       "slug": "CandyCane-173878",
       "title": "Candy Cane",
       "number": 173878,
       "model": "Sticky Sweet",
       "backdrop": "Carrot Juice",
-      "ton": 7.34,
-      "price": 293
-    },
-    {
-      "id": "cc399b57-f28a-4887-b50e-5eae3e29dd06",
-      "slug": "ChillFlame-94931",
-      "title": "Chill Flame",
-      "number": 94931,
-      "model": "Prometheus",
-      "backdrop": "Hunter Green",
       "ton": 7.34,
       "price": 293
     },
@@ -237,6 +207,36 @@
       "number": 93457,
       "model": "Rosepepper",
       "backdrop": "French Blue",
+      "ton": 7.37,
+      "price": 294
+    },
+    {
+      "id": "44772733-d419-487f-83f0-713eb77e97ef",
+      "slug": "InstantRamen-97303",
+      "title": "Instant Ramen",
+      "number": 97303,
+      "model": "Bacon",
+      "backdrop": "Cappuccino",
+      "ton": 7.37,
+      "price": 294
+    },
+    {
+      "id": "56d93933-1055-4f08-8f03-7c179efa502f",
+      "slug": "LunarSnake-165085",
+      "title": "Lunar Snake",
+      "number": 165085,
+      "model": "Sun Serpent",
+      "backdrop": "Shamrock Green",
+      "ton": 7.37,
+      "price": 294
+    },
+    {
+      "id": "68057076-bb31-4a61-9161-49a29e88b55b",
+      "slug": "WhipCupcake-171280",
+      "title": "Whip Cupcake",
+      "number": 171280,
+      "model": "Fantastic Four",
+      "backdrop": "Hunter Green",
       "ton": 7.37,
       "price": 294
     }
