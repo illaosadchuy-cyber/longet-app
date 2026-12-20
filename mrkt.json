@@ -8,27 +8,7 @@
       "model": "Circus",
       "backdrop": "Pure Gold",
       "ton": 7.32,
-      "price": 291
-    },
-    {
-      "id": "73ba2210-72ab-4894-a2ff-d755c1c97e35",
-      "slug": "WhipCupcake-268812",
-      "title": "Whip Cupcake",
-      "number": 268812,
-      "model": "Biohazard",
-      "backdrop": "Tomato",
-      "ton": 7.33,
-      "price": 291
-    },
-    {
-      "id": "c8e1fca7-7586-4253-be3e-bec8996743b5",
-      "slug": "ChillFlame-440200",
-      "title": "Chill Flame",
-      "number": 440200,
-      "model": "Flashlight",
-      "backdrop": "Gunship Green",
-      "ton": 7.33,
-      "price": 291
+      "price": 290
     },
     {
       "id": "6e7bfce0-bbdb-4d09-b877-9110019d1858",
@@ -37,16 +17,6 @@
       "number": 101670,
       "model": "Crimson Jade",
       "backdrop": "Battleship Grey",
-      "ton": 7.34,
-      "price": 291
-    },
-    {
-      "id": "7a8a3f70-ae6b-4790-9444-cee64bdc52de",
-      "slug": "TamaGadget-101483",
-      "title": "Tama Gadget",
-      "number": 101483,
-      "model": "Tropic Wave",
-      "backdrop": "Chocolate",
       "ton": 7.34,
       "price": 291
     },
@@ -67,6 +37,16 @@
       "number": 231009,
       "model": "Squid Wok",
       "backdrop": "Malachite",
+      "ton": 7.34,
+      "price": 291
+    },
+    {
+      "id": "9ec6cd2d-b25f-497f-9ac6-a892b94fa40e",
+      "slug": "InstantRamen-372369",
+      "title": "Instant Ramen",
+      "number": 372369,
+      "model": "Eyeballs",
+      "backdrop": "Moonstone",
       "ton": 7.34,
       "price": 291
     },
@@ -238,7 +218,27 @@
       "model": "Wood Snake",
       "backdrop": "Lavender",
       "ton": 7.37,
-      "price": 293
+      "price": 292
+    },
+    {
+      "id": "0857a606-422b-433b-a2ce-0d8b5f018f60",
+      "slug": "LunarSnake-141219",
+      "title": "Lunar Snake",
+      "number": 141219,
+      "model": "Kinder Garter",
+      "backdrop": "Azure Blue",
+      "ton": 7.37,
+      "price": 292
+    },
+    {
+      "id": "0f773cab-5bd1-4da0-9829-770781f0177c",
+      "slug": "SnakeBox-40147",
+      "title": "Snake Box",
+      "number": 40147,
+      "model": "Sunshine",
+      "backdrop": "Neon Blue",
+      "ton": 7.37,
+      "price": 292
     }
   ]
 }
