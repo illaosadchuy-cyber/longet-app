@@ -1,32 +1,12 @@
 {
   "items": [
     {
-      "id": "eeef0f3b-9bbb-4750-a0d5-6568e60c69e0",
-      "slug": "SnakeBox-52991",
-      "title": "Snake Box",
-      "number": 52991,
-      "model": "Secret Santa",
-      "backdrop": "Gunship Green",
-      "ton": 7.33,
-      "price": 292
-    },
-    {
       "id": "6e7bfce0-bbdb-4d09-b877-9110019d1858",
       "slug": "LunarSnake-101670",
       "title": "Lunar Snake",
       "number": 101670,
       "model": "Crimson Jade",
       "backdrop": "Battleship Grey",
-      "ton": 7.34,
-      "price": 293
-    },
-    {
-      "id": "8e8250c4-49f9-4c35-b0d1-6caca5860021",
-      "slug": "InstantRamen-270348",
-      "title": "Instant Ramen",
-      "number": 270348,
-      "model": "Broth Pack",
-      "backdrop": "Rosewood",
       "ton": 7.34,
       "price": 293
     },
@@ -237,6 +217,26 @@
       "number": 171280,
       "model": "Fantastic Four",
       "backdrop": "Hunter Green",
+      "ton": 7.37,
+      "price": 294
+    },
+    {
+      "id": "77627314-dd2b-46b3-97f6-69e1b4bc8193",
+      "slug": "IceCream-146863",
+      "title": "Ice Cream",
+      "number": 146863,
+      "model": "Starship",
+      "backdrop": "Burgundy",
+      "ton": 7.37,
+      "price": 294
+    },
+    {
+      "id": "8864abbe-f701-47f2-8fbd-b5b076f6e308",
+      "slug": "LunarSnake-117951",
+      "title": "Lunar Snake",
+      "number": 117951,
+      "model": "Polarized",
+      "backdrop": "Caramel",
       "ton": 7.37,
       "price": 294
     }
