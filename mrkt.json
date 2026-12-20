@@ -1,12 +1,52 @@
 {
   "items": [
     {
+      "id": "c4283aa8-10c5-49e8-b9af-b69521f340d7",
+      "slug": "ViceCream-398259",
+      "title": "Vice Cream",
+      "number": 398259,
+      "model": "Circus",
+      "backdrop": "Pure Gold",
+      "ton": 7.32,
+      "price": 291
+    },
+    {
+      "id": "73ba2210-72ab-4894-a2ff-d755c1c97e35",
+      "slug": "WhipCupcake-268812",
+      "title": "Whip Cupcake",
+      "number": 268812,
+      "model": "Biohazard",
+      "backdrop": "Tomato",
+      "ton": 7.33,
+      "price": 291
+    },
+    {
+      "id": "c8e1fca7-7586-4253-be3e-bec8996743b5",
+      "slug": "ChillFlame-440200",
+      "title": "Chill Flame",
+      "number": 440200,
+      "model": "Flashlight",
+      "backdrop": "Gunship Green",
+      "ton": 7.33,
+      "price": 291
+    },
+    {
       "id": "6e7bfce0-bbdb-4d09-b877-9110019d1858",
       "slug": "LunarSnake-101670",
       "title": "Lunar Snake",
       "number": 101670,
       "model": "Crimson Jade",
       "backdrop": "Battleship Grey",
+      "ton": 7.34,
+      "price": 291
+    },
+    {
+      "id": "7a8a3f70-ae6b-4790-9444-cee64bdc52de",
+      "slug": "TamaGadget-101483",
+      "title": "Tama Gadget",
+      "number": 101483,
+      "model": "Tropic Wave",
+      "backdrop": "Chocolate",
       "ton": 7.34,
       "price": 291
     },
@@ -121,16 +161,6 @@
       "price": 291
     },
     {
-      "id": "27bf95a6-701e-4263-9760-494b8d29924a",
-      "slug": "ChillFlame-127088",
-      "title": "Chill Flame",
-      "number": 127088,
-      "model": "Paper Lantern",
-      "backdrop": "Steel Grey",
-      "ton": 7.35,
-      "price": 291
-    },
-    {
       "id": "44772733-d419-487f-83f0-713eb77e97ef",
       "slug": "InstantRamen-97303",
       "title": "Instant Ramen",
@@ -138,17 +168,7 @@
       "model": "Bacon",
       "backdrop": "Cappuccino",
       "ton": 7.35,
-      "price": 291
-    },
-    {
-      "id": "99557a78-ee5a-4ee4-9348-a96a1bc0a7c4",
-      "slug": "CandyCane-209232",
-      "title": "Candy Cane",
-      "number": 209232,
-      "model": "Tropico",
-      "backdrop": "Caramel",
-      "ton": 7.35,
-      "price": 291
+      "price": 292
     },
     {
       "id": "a4d98c6a-a548-4b13-81ba-f5cc92f73e90",
@@ -158,7 +178,7 @@
       "model": "Water Snake",
       "backdrop": "Cappuccino",
       "ton": 7.35,
-      "price": 291
+      "price": 292
     },
     {
       "id": "bfd788b2-29d8-4636-8e60-ba9ed4abddea",
@@ -168,7 +188,7 @@
       "model": "Seafood",
       "backdrop": "Grape",
       "ton": 7.35,
-      "price": 291
+      "price": 292
     },
     {
       "id": "bff28d0e-0cc1-49bd-9f62-5eca6bd5737a",
@@ -178,7 +198,7 @@
       "model": "Tiki Torch",
       "backdrop": "Electric Indigo",
       "ton": 7.35,
-      "price": 291
+      "price": 292
     },
     {
       "id": "e79a49d6-d346-4378-9b7d-253f49e67079",
@@ -188,7 +208,7 @@
       "model": "Secret Santa",
       "backdrop": "Pine Green",
       "ton": 7.35,
-      "price": 291
+      "price": 292
     },
     {
       "id": "369411b2-d2ea-463f-8e9c-9c9038c0bbc4",
@@ -218,27 +238,7 @@
       "model": "Wood Snake",
       "backdrop": "Lavender",
       "ton": 7.37,
-      "price": 292
-    },
-    {
-      "id": "0857a606-422b-433b-a2ce-0d8b5f018f60",
-      "slug": "LunarSnake-141219",
-      "title": "Lunar Snake",
-      "number": 141219,
-      "model": "Kinder Garter",
-      "backdrop": "Azure Blue",
-      "ton": 7.37,
-      "price": 292
-    },
-    {
-      "id": "0f773cab-5bd1-4da0-9829-770781f0177c",
-      "slug": "SnakeBox-40147",
-      "title": "Snake Box",
-      "number": 40147,
-      "model": "Sunshine",
-      "backdrop": "Neon Blue",
-      "ton": 7.37,
-      "price": 292
+      "price": 293
     }
   ]
 }
